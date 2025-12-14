@@ -1,0 +1,17 @@
+[
+  {
+    "title": "My Image 1",
+    "description": "Description for image one.",
+    "link": "https://raw.githubusercontent.com/username/repo/main/image1.png"
+  },
+  {
+    "title": "My Image 2",
+    "description": "Description for image two.",
+    "link": "https://raw.githubusercontent.com/username/repo/main/image2.png"
+  },
+  {
+    "title": "My Image 3",
+    "description": "Description for image three.",
+    "link": "https://raw.githubusercontent.com/username/repo/main/image3.png"
+  }
+]
